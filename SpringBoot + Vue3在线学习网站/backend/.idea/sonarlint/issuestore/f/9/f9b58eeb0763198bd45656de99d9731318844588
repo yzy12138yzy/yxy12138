@@ -1,0 +1,11 @@
+
+n
+java:S1192K"SDefine a constant instead of duplicating this literal "æ–‡ä»¶ä¸Šä¼ å¤±è´¥" 3 times.(Ë¸Œüÿÿÿÿ
+w
+java:S1488o"\Immediately return this expression instead of assigning it to the temporary variable "dict".(‰÷ÃÊıÿÿÿÿ
+Z
+java:S3252:"?Use static access with "cn.hutool.core.text.StrPool" for "DOT".(äÚ¾Üüÿÿÿÿ
+V	java:S125?"<This block of commented-out lines of code should be removed.(ø—ı·ÿÿÿÿÿ
+Z
+java:S3252Y"?Use static access with "cn.hutool.core.text.StrPool" for "DOT".(äÚ¾Üüÿÿÿÿ
+V	java:S125]"<This block of commented-out lines of code should be removed.(ø—ı·ÿÿÿÿÿ

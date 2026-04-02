@@ -1,0 +1,28 @@
+
+	java:S112o"FDefine and throw a dedicated exception instead of using a generic one.(ŸÅı»J$96e0345b-f448-4004-ae49-4f5d54ddef49
+‡	java:S112Š"FDefine and throw a dedicated exception instead of using a generic one.(…”á§ùÿÿÿÿJ$e33fffcf-7ac0-43ac-a74f-923c88ce6e42
+r
+java:S1128"7Remove this unused import 'cn.hutool.core.util.IdUtil'.(—£š	J$adee7b3d-ad6a-4415-a490-fc391ab00a97
+v
+java:S1128";Remove this unused import 'cn.hutool.crypto.digest.BCrypt'.(ØæÖfJ$a03dbb9d-92fe-4b99-855d-b075765ceca4
+z
+java:S1128"9Remove this unused import 'cn.hutool.core.date.DateUtil'.(‹œ‰ÁıÿÿÿÿJ$107e1363-63a0-49fe-b8a0-5fb0eea0c59f
+x
+java:S1128"<Remove this unused import 'com.example.project.entity.User'.(„¬ÚúJ$f249442a-0b19-4049-b1e8-143ceba8ff45
+~
+java:S1128"BRemove this unused import 'com.example.project.mapper.UserMapper'.(®Ò“òJ$0cdd07ae-42d3-4f31-9bfb-b987019cae99
+„
+java:S1128	"CRemove this unused import 'com.example.project.utils.SessionUtils'.(åËŸèüÿÿÿÿJ$c9571264-4330-4c37-b9dc-b710b9cbbc4e
+‹
+java:S1128
+"JRemove this unused import 'cn.dev33.satoken.annotation.SaCheckPermission'.(·½¹øÿÿÿÿJ$86b90a77-bd66-493f-97e5-ace5cfb5bae2
+„
+java:S1128"HRemove this unused import 'com.example.project.utils.SpringContextUtil'.(°ÈªäJ$0293da47-096f-4dac-9485-fa32f8ab6573
+}
+java:S1128"ARemove this unused import 'cn.dev33.satoken.annotation.SaIgnore'.(»š‹‚J$88ce212c-ddac-45fa-aefe-a0d510a0c8ab
+
+java:S1128"ERemove this unused import 'com.example.project.service.IUserService'.(†Î‘œJ$07adb120-9302-4ac7-b2f7-771a67785636
+y
+java:S1128"8Remove this unused import 'java.util.stream.Collectors'.(Óóº´úÿÿÿÿJ$31e8b293-2454-48e8-9328-3120a6c51c22
+–
+java:S1128"ZRemove this unused import 'com.baomidou.mybatisplus.core.conditions.update.UpdateWrapper'.(îÙ’•J$ddb7995d-bb50-472b-9311-8d9bec9a8f6c

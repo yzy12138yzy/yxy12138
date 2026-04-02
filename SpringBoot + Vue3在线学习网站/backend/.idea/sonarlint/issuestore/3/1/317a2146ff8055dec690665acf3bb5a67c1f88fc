@@ -1,0 +1,16 @@
+
+`	java:S112A"FDefine and throw a dedicated exception instead of using a generic one.(Ë¨¢½üÿÿÿÿ
+\	java:S112Ç"FDefine and throw a dedicated exception instead of using a generic one.(¸ßŠÓ
+k
+java:S1192D"PDefine a constant instead of duplicating this literal "æœªæ‰¾åˆ°ç”¨æˆ·" 3 times.(Ü§½Žþÿÿÿÿ
+a
+java:S2184."FCast one of the operands of this multiplication operation to a "long".(’¡±Ïøÿÿÿÿ
+V	java:S125F"<This block of commented-out lines of code should be removed.(Þ†¢ÿÿÿÿÿ
+V	java:S125R"<This block of commented-out lines of code should be removed.(ÓÊ±©úÿÿÿÿ
+c
+java:S3252¸"LUse static access with "cn.hutool.core.text.CharSequenceUtil" for "isBlank".(ÙÁ£É
+W	java:S125º"<This block of commented-out lines of code should be removed.(×êåíûÿÿÿÿ
+h
+java:S3252½"LUse static access with "cn.hutool.core.text.CharSequenceUtil" for "isBlank".(ƒÑðæýÿÿÿÿ
+J
+java:S1068."/Remove this unused "TIME_IN_MS5" private field.(’¡±Ïøÿÿÿÿ

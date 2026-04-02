@@ -1,0 +1,30 @@
+
+–
+java:S2293ï"YReplace the type specification in this constructor call with the diamond operator ("<>").(Õ÷ÄÔJ$32cee2b4-b1f6-4c69-a1f8-b22052941aeb
+–
+java:S2293ù"YReplace the type specification in this constructor call with the diamond operator ("<>").(Õ÷ÄÔJ$9af0f084-567a-4a52-87e3-40e45e6de732
+›
+java:S2293¹"YReplace the type specification in this constructor call with the diamond operator ("<>").(ÕİĞ†üÿÿÿÿJ$0bce2c67-7eb9-464d-a8a0-7f6605e7d247
+›
+java:S2293Æ"YReplace the type specification in this constructor call with the diamond operator ("<>").(ÕİĞ†üÿÿÿÿJ$f99e14cb-5a13-47a0-b34f-e4f89df44197
+›
+java:S2293Ğ"YReplace the type specification in this constructor call with the diamond operator ("<>").(ÕİĞ†üÿÿÿÿJ$333634ea-67b2-4dce-b5ae-df70dccaa0b5
+‡
+java:S1192º"JDefine a constant instead of duplicating this literal "follow_id" 3 times.(ä¨ÎJ$f87ca8f4-3c1f-4b49-bf21-d7369ea865d0
+Š
+java:S1192›"HDefine a constant instead of duplicating this literal "user_id" 9 times.(ĞÊÄ«şÿÿÿÿJ$403c8ad9-8474-479b-a8a9-f4a3541d0e76
+†
+java:S1192¦"IDefine a constant instead of duplicating this literal "vedio_id" 5 times.(›Ş§†J$27fa0700-347f-4c8f-8d48-1e9f68896cb6
+	java:S117Ş"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÉòáÍJ$1d29e6e2-2dea-4060-98aa-2d2a4732082a
+“
+java:S3252ç"OUse static access with "cn.hutool.core.text.CharSequenceUtil" for "isNotBlank".(ƒÎÀ¼8€¼¢Õû2J$9fabe837-f6b2-49e8-a8a7-75721b88d5b1
+“
+java:S3252ê"JUse static access with "cn.hutool.core.collection.CollUtil" for "isEmpty".(øÀè–ûÿÿÿÿ8‡¼¢Õû2J$291324c4-825d-45ba-8580-d4727be3a957
+c
+java:S3864¨"!Remove this use of "Stream.peek".(Öâ‚¥şÿÿÿÿJ$b38c6f5b-b6bf-43d8-a42a-9c085a4ad72c
+^
+java:S3864±"!Remove this use of "Stream.peek".(¶…†½J$77a70e3c-2a61-4f5a-af7b-ea4cdb24adbe
+“
+java:S3252¯"JUse static access with "cn.hutool.core.collection.CollUtil" for "isEmpty".(øÀè–ûÿÿÿÿ8ö¼¢Õû2J$f6d76676-ce6b-4692-8e6f-0e91a5a22ab4
+[
+java:S2119ì"Save and re-use this "Random".(ñÄÛàJ$5503c0b2-d65d-48a3-bda5-c6766b4264af

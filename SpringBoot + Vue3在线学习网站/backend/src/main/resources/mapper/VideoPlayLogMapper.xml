@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.project.mapper.VideoPlayLogMapper">
+
+    <select id="getPlayTrend" resultType="java.util.Map">
+        SELECT
+            DATE_FORMAT(play_time, '%Y-%m-%d') AS date,
+            COUNT(*) AS playCount,
+            SUM(play_duration) AS totalDuration
+        FROM video_play_log
+        WHERE user_id = #{userId}
+        GROUP BY DATE_FORMAT(play_time, '%Y-%m-%d')
+        ORDER BY date ASC
+    </select>
+
+    <select id="getCategoryAnalysis" resultType="java.util.Map">
+        SELECT
+            v.category AS categoryName,
+            SUM(vpl.play_duration) AS totalStudyDuration,
+            COUNT(*) AS playCount
+        FROM video_play_log vpl
+                 LEFT JOIN vedio v ON vpl.video_id = v.id
+        WHERE vpl.user_id = #{userId}
+        GROUP BY v.category
+        ORDER BY totalStudyDuration DESC
+    </select>
+
+</mapper>
